@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wood Mood pizza – برج البحري</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:'#17100b',card:'#261a12',gold:'#f2b33d',ember:'#d96b27'}}}}</script>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}body{font-family:Cairo,Tahoma,sans-serif}.logo{font-family:'Playfair Display',serif}
+.run{display:flex;width:max-content;animation:run 20s linear infinite}@keyframes run{to{transform:translateX(50%)}}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+@media(prefers-reduced-motion:reduce){.run{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="bg-bg text-amber-50 pb-24">
+
+<header class="sticky top-0 z-20 bg-bg/95 border-b border-gold/20">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+    <a href="#top" class="flex items-center gap-2" dir="ltr"><img src="logo.jpg" alt="" class="w-9 h-9 rounded-full"><span dir="ltr" class="logo">W<span class="text-ember">OO</span>D M<span class="text-ember">OO</span>D</span></a>
+    <nav class="flex gap-4 text-sm font-semibold"><a href="#menu">القائمة</a><a href="#late">السهرة</a><a href="#loc">موقعنا</a></nav>
+    <a href="tel:+213793206464" class="rounded-full bg-gold text-bg px-3 py-1.5 text-sm font-extrabold">📞 اتصل</a>
+  </div>
+</header>
+
+<section id="top" class="text-center px-4 py-14" style="background:radial-gradient(circle at 50% 20%,rgba(217,107,39,.35),transparent 60%)">
+  <img src="logo.jpg" alt="لوغو Wood Mood" class="mx-auto w-36 h-36 rounded-full shadow-[0_0_60px_rgba(242,179,61,.45)]">
+  <p class="mt-4 text-5xl font-bold"><span dir="ltr" class="logo">W<span class="text-ember">OO</span>D M<span class="text-ember">OO</span>D</span></p>
+  <p class="text-gold font-black tracking-wide" dir="ltr">PIZZA FEU DE BOIS</p>
+  <h1 class="mt-7 text-4xl sm:text-6xl font-black leading-tight">مزاج الحطب<br><span class="text-gold">في قلب برج البحري</span></h1>
+  <p class="mt-4 text-amber-50/80">Pizza على الحطب، Panozzo، Crêpes وJus Pressé. مفتوحون لكم حتى الثانية صباحًا!</p>
+  <div class="mt-7 flex flex-wrap justify-center gap-3 font-extrabold">
+    <a href="#menu" class="rounded-full bg-gold text-bg px-7 py-3">تصفح القائمة</a>
+    <a href="https://wa.me/213793206464" target="_blank" rel="noopener" class="rounded-full border-2 border-gold text-gold px-7 py-3">اطلب عبر WhatsApp</a>
+  </div>
+  <div class="mt-10 max-w-md mx-auto grid grid-cols-3 gap-2 text-xs">
+    <div class="rounded-2xl bg-card p-3"><bdi dir="ltr" class="block text-base font-black text-gold">11–02</bdi>الجمعة من 17:00</div>
+    <div class="rounded-2xl bg-card p-3"><bdi class="block text-base font-black text-gold">3.8 ★</bdi>51 تقييم Google</div>
+    <div class="rounded-2xl bg-card p-3"><bdi class="block text-base font-black text-gold">600 DA</bdi>تبدأ البيتزا</div>
+  </div>
+</section>
+
+<div class="overflow-hidden bg-gold text-bg font-black py-2 whitespace-nowrap" aria-hidden="true">
+  <div class="run" id="run"></div>
+</div>
+
+
+<section id="menu" class="max-w-5xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-black text-center">القائمة</h2>
+  <div id="tabs" class="flex flex-wrap justify-center gap-2 my-6 text-sm font-bold"></div>
+  <div id="list" class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3"></div>
+  <p class="text-center text-sm text-amber-50/60 mt-5">* قائمة وأسعار تجريبية، يرجى التأكد عند الطلب.</p>
+</section>
+
+<section id="late" class="max-w-5xl mx-auto px-4">
+  <div class="rounded-3xl border border-gold/40 bg-gradient-to-br from-ember/30 to-card p-8 text-center">
+    <h2 class="text-2xl font-black text-gold">🌙 سهرتكم مع Wood Mood</h2>
+    <p class="mt-3 leading-loose">نستقبل طلباتكم كل ليلة حتى 02:00 صباحًا، <bdi>Livraison</bdi> أو <bdi>À emporter</bdi>.</p>
+  </div>
+</section>
+
+<section id="loc" class="max-w-5xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-black text-center mb-6">موقعنا وتواصل</h2>
+  <img src="front.jpg" alt="واجهة Wood Mood pizza" class="w-full rounded-2xl border border-gold/40">
+  <a class="my-4 block text-center rounded-full bg-gold text-bg font-extrabold py-3" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Wood+Mood+pizza+Bordj+El+Bahri&query_place_id=ChIJb5VtdgBPjhIRUtqylDa8IBs">🗺️ فتح الخريطة</a>
+  <a id="insta" class="mb-4 block text-center rounded-full text-white font-extrabold py-3 bg-gradient-to-l from-purple-600 via-pink-600 to-orange-500" target="_blank" rel="noopener" href="https://www.instagram.com/">📸 تابعنا على Instagram</a>
+  <a id="fb" class="mb-4 block text-center rounded-full text-white font-extrabold py-3 bg-[#1877F2]" target="_blank" rel="noopener" href="https://www.facebook.com/">👍 تابعنا على Facebook</a>
+  <a class="mb-4 block text-center rounded-full text-white font-extrabold py-3 bg-[#6b21a8]" target="_blank" rel="noopener" href="https://delivery.yassir.com/ar/restaurants/68dbe4eacc3f85758e547e2a/Wood-Mood-Pizza">🛵 اطلب عبر Yassir</a>
+  <div class="grid gap-3 sm:grid-cols-2">
+    <div class="rounded-2xl bg-card p-5"><b class="block text-gold">📍 العنوان</b>برج البحري، الجزائر العاصمة</div>
+    <div class="rounded-2xl bg-card p-5"><b class="block text-gold">🕚 ساعات العمل</b>السبت – الخميس: <bdi dir="ltr">11:00 – 02:00</bdi><br>الجمعة: <bdi dir="ltr">17:00 – 02:00</bdi></div>
+    <div class="rounded-2xl bg-card p-5"><b class="block text-gold">📞 الهاتف</b><a class="underline" href="tel:+213793206464"><bdi dir="ltr">0793 20 64 64</bdi></a></div>
+    <div class="rounded-2xl bg-card p-5"><b class="block text-gold">⭐ التقييم</b><bdi>3.8 / 5</bdi> (51 تقييم على Google، ديسمبر 2026)</div>
+  </div>
+</section>
+
+<footer class="text-center text-sm text-amber-50/60 px-4">© <bdi>Wood Mood pizza</bdi> – برج البحري<br>نموذج تجريبي (Démo) من تصميم <bdi>StoreFront DZ</bdi></footer>
+
+<button id="view" class="fixed bottom-4 inset-x-4 z-20 mx-auto max-w-md flex justify-between rounded-full bg-[#25D366] text-[#08301a] px-6 py-4 font-black shadow-2xl">
+  <span>🛒 عرض الطلب (<span id="count">0</span>)</span><bdi id="total">0 DA</bdi>
+</button>
+
+<dialog id="sheet" class="w-[calc(100%-1.5rem)] max-w-md rounded-3xl bg-card text-amber-50 p-5">
+  <h2 class="text-2xl font-black text-gold mb-3">طلبك</h2>
+  <div id="lines" class="space-y-1 mb-4"></div>
+  <form id="form" class="space-y-3" novalidate>
+    <select id="type" class="w-full rounded-xl bg-bg px-4 py-3" aria-label="نوع الطلب"><option>Livraison</option><option>À emporter</option></select>
+    <input id="address" class="w-full rounded-xl bg-bg px-4 py-3" placeholder="العنوان (للتوصيل)" aria-label="العنوان">
+    <p id="error" class="text-orange-300 font-semibold" role="alert"></p>
+    <button class="w-full rounded-full bg-[#25D366] text-[#08301a] py-3 font-black">إتمام الطلب عبر WhatsApp</button>
+    <button type="button" id="close" class="w-full py-2 underline">متابعة التصفح</button>
+  </form>
+</dialog>
+
+<script>
+const INSTAGRAM = ''; // ← ضع اسم الحساب هنا بدون @
+const FACEBOOK = ''; // ← ضع رابط صفحة Facebook الكامل هنا
+const PHONE = '213793206464';
+const CATS = ['🍕 Classiques','⭐ Signatures','🥤 Boissons & Extras','🥖 Panozzo','🥞 Crêpes','🍊 Jus Pressé'];
+const items = [
+  [0,'Pizza Margherita',600,'طماطم، mozzarella، حبق'],[0,'Pizza Pepperoni',850,'pepperoni بقري، mozzarella'],[0,'4 Fromages',950,'أربعة أنواع جبن'],
+  [1,'Wood Mood Signature',1200,'لحم مفروم، champignons، بصل مكرمل'],[1,'La Forestière',1100,'دجاج، champignons، crème'],[1,'La Végétarienne',900,'خضر مشوية، زيتون'],
+  [2,'Boisson',150,'33cl'],[2,'Citronnade Maison',250,'ليمون ونعناع'],[2,'Tiramisu',400,'تحلية المحل'],
+  [3,'Panozzo Poulet',500,'دجاج و fromage'],[3,'Panozzo Viande',600,'لحم مفروم و fromage'],
+  [4,'Crêpe Chocolat',300,'chocolat'],[4,'Crêpe Banane Chocolat',400,'موز و chocolat'],
+  [5,'Jus d\'Orange',250,'برتقال معصور'],[5,'Citron Pressé',200,'ليمون معصور']
+].map(([cat,name,price,desc]) => ({cat,name,price,desc,qty:0}));
+const $ = id => document.getElementById(id);
+let current = 0;
+const chosen = () => items.filter(p => p.qty);
+const total = () => items.reduce((s,p) => s + p.price * p.qty, 0);
+
+function render() {
+  $('tabs').innerHTML = CATS.map((c,i) => `<button data-tab="${i}" aria-pressed="${i === current}" class="rounded-full px-4 py-2 border border-gold/50 ${i === current ? 'bg-gold text-bg' : ''}">${c}</button>`).join('');
+  $('list').innerHTML = items.map((p,i) => p.cat !== current ? '' : `
+    <div class="rounded-2xl bg-card border border-gold/15 p-4">
+      <div class="flex justify-between gap-2 font-extrabold"><bdi>${p.name}</bdi><bdi class="text-gold whitespace-nowrap">${p.price} DA</bdi></div>
+      <p class="text-sm text-amber-50/60 mt-1">${p.desc}</p>
+      <div class="mt-3 flex items-center justify-end gap-3" dir="ltr">
+        <button data-i="${i}" data-d="-1" aria-label="إنقاص" class="w-9 h-9 rounded-full border border-gold/50">−</button>
+        <b>${p.qty}</b>
+        <button data-i="${i}" data-d="1" aria-label="إضافة" class="w-9 h-9 rounded-full bg-gold text-bg font-black">+</button>
+      </div>
+    </div>`).join('');
+  $('count').textContent = items.reduce((s,p) => s + p.qty, 0);
+  $('total').textContent = total() + ' DA';
+}
+
+document.addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.tab) { current = Number(b.dataset.tab); render(); }
+  if (b.dataset.i) { const p = items[b.dataset.i]; p.qty = Math.max(0, p.qty + Number(b.dataset.d)); render(); }
+});
+
+$('view').onclick = () => {
+  $('error').textContent = '';
+  $('lines').innerHTML = chosen().map(p => `<div class="flex justify-between"><bdi>${p.qty} × ${p.name}</bdi><bdi>${p.qty * p.price} DA</bdi></div>`).join('') + (total() ? `<div class="flex justify-between font-black text-gold border-t border-gold/30 pt-2"><span>المجموع</span><bdi>${total()} DA</bdi></div>` : '<p>لم تختر شيئًا بعد، أضف من القائمة.</p>');
+  $('sheet').showModal();
+};
+$('close').onclick = () => $('sheet').close();
+$('type').onchange = () => { $('address').hidden = $('type').value !== 'Livraison'; };
+
+$('form').onsubmit = e => {
+  e.preventDefault();
+  const type = $('type').value, address = $('address').value.trim();
+  if (!total()) return $('error').textContent = 'أضف طبقًا أولًا';
+  if (type === 'Livraison' && !address) return $('error').textContent = 'اكتب العنوان للتوصيل';
+  const msg = ['السلام عليكم، حاب ندير Commande 🍕', '', ...chosen().map(p => `• ${p.qty} × ${p.name}`), '', `المجموع: ${total()} DA`, `الطلب: ${type}`, ...(type === 'Livraison' ? [`العنوان: ${address}`] : [])].join('\n');
+  window.open(`https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+};
+
+$('run').innerHTML = '<span class="px-3">🍕 Pizza • 🔥 Feu de bois • 🛵 Livraison • 🛍️ À emporter • 🥖 Panozzo • 🥞 Crêpes • 🍊 Jus Pressé •</span>'.repeat(8);
+render();
+if (INSTAGRAM) $('insta').href = `https://www.instagram.com/${INSTAGRAM}/`;
+</script>
+</body>
+</html>
